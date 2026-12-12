@@ -12,3 +12,4 @@ Thumbs.db
 .vscode/
 .idea/
 _push_via_api.py
+_analyze_ufld.py

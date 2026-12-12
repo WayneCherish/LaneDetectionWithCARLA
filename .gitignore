@@ -1,0 +1,14 @@
+# WorkBuddy 项目内部数据（非交付内容）
+.workbuddy/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+_push_via_api.py

@@ -1,0 +1,11 @@
+# 推理环境依赖（在已有 torch 2.7.1+cu118 / torchvision 0.22.1+cu118 的 Python 3.10 环境中安装）
+# 用途：运行 ufld_lane_detector.py 做车道线检测（不需要 DALI，因为检测走 OpenCV 预处理）
+# 实测环境：MapTR conda env, python 3.10.20, torch 2.7.1+cu118, torchvision 0.22.1+cu118
+opencv-python>=4.5.4.60
+tqdm
+addict
+scikit-learn
+pathspec
+imagesize
+ujson
+numpy

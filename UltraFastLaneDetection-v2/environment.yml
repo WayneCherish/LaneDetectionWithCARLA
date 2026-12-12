@@ -1,0 +1,22 @@
+name: UFLDV2
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.6.13
+  - pytorch=1.8.1
+  - torchvision=0.9.1
+  - cudatoolkit=10.1
+  - numpy=1.19.5
+  - pip
+  - pip:
+      - opencv-python==4.5.4.60
+      - tqdm
+      - tensorboard
+      - addict
+      - scikit-learn
+      - pathspec
+      - imagesize
+      - ujson
+      - nvidia-dali-cuda110==1.27.0

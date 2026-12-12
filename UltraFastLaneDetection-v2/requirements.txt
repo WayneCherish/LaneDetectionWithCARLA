@@ -1,0 +1,8 @@
+opencv-python==4.5.4.60
+tqdm
+tensorboard
+addict
+scikit-learn
+pathspec
+imagesize
+ujson
